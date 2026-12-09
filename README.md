@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-My name is Jesse and I'm a math student at the University of Waterloo.
+My name is Jesse and I'm a mathematical physics student at the University of Waterloo.
 
 I enjoy building software, math/physics, and my cats
 <!--
